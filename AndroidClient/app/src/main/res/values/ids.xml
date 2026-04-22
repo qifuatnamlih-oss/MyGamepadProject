@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="TAG_ID" type="id" />
+    <item name="TAG_OFFSET" type="id" />
+    <item name="TAG_GROUP" type="id" />
+</resources>

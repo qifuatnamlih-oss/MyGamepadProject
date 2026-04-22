@@ -1,0 +1,6 @@
+﻿PERHATIAN: Server ini memerlukan driver ViGEmBus agar dapat berfungsi dengan baik.
+
+Jika Anda belum menginstalnya, silakan unduh dan instal dari:
+https://github.com/ViGEm/ViGEmBus/releases
+
+Aplikasi Launcher akan membantu mendeteksi status driver ini dan menyediakan link unduhan setelah instalasi selesai. Tanpa driver ini, simulasi gamepad tidak akan berjalan.

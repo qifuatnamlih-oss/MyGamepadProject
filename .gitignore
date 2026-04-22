@@ -1,0 +1,28 @@
+# Visual Studio & .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Android (AndroidClient)
+.gradle/
+**/build/
+*.iml
+.idea/
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# Project specific
+dist/
+*.zip
+*.7z
+*.exe
+
+# Secrets and Local Configs
+appsettings.json
+publish/wwwroot/config.js
+AndroidClient/local.properties
